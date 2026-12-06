@@ -5,7 +5,7 @@
   <remote name="onyx-gl" fetch="https://gitlab.com/sachinbarange86/" />
 
   <!-- Device -->
-  <project path="device/xiaomi/onyx" name="android_device_xiaomi_onyx" remote="onyx-gh" revision="wip" />
+  <project path="device/xiaomi/onyx" name="android_device_xiaomi_onyx" remote="onyx-gh" revision="test" />
 
   <!-- Vendor -->
   <project path="vendor/xiaomi/onyx" name="proprietary_vendor_xiaomi_onyx" remote="onyx-gl" revision="16.2" />
@@ -22,6 +22,6 @@
   <!-- Apps -->
   <project path="packages/apps/LunarisDolby" name="android_packages_apps_LunarisDolby" remote="onyx-gh" revision="16.0" />
   <project path="packages/apps/GameBar" name="android_packages_apps_GameBar" remote="onyx-gh" revision="lineage-23.2" />
-  <project path="packages/apps/NotGameTurbo" name="android_packages_apps_NotGameTurbo" remote="onyx-gh" revision="lineage-23.2" />
+  <project path="packages/apps/NotGameTurbo" name="android_packages_apps_NotGameTurbo" remote="onyx-gh" revision="test" />
 
 </manifest>
